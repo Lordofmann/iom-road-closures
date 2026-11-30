@@ -1,7 +1,19 @@
 {
-  "last_fetch": "2026-11-27T16:26:12Z",
+  "last_fetch": "2026-11-30T18:51:04Z",
   "schedule_changed": true,
   "headlines": [
+    {
+      "title": "Isle of Man TT Races announces new 'leadership structure'",
+      "url": "https://www.manxradio.com/news/isle-of-man-news/isle-of-man-tt-races-announces-new-leadership-structure/",
+      "first_seen": "2026-11-30T18:51:04Z",
+      "source_date": "Thompson first took charge of the event in 2012"
+    },
+    {
+      "title": "Birchall & Wilkes confirm plans for TT 2027",
+      "url": "https://www.manxradio.com/news/isle-of-man-sport/birchall-and-wilkes-confirm-plans-for-tt-2027/",
+      "first_seen": "2026-11-30T18:51:04Z",
+      "source_date": "Thompson first took charge of the event in 2012"
+    },
     {
       "title": "2027 Manx Grand Prix & Classic TT schedules announced",
       "url": "https://www.manxradio.com/news/isle-of-man-sport/2027-manx-grand-prix-schedule-announced/",
