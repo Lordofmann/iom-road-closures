@@ -1,9 +1,20 @@
 {
-  "fetched_at": "2026-12-17T12:42:53Z",
+  "fetched_at": "2026-12-18T12:20:39Z",
   "source_url": "https://www.iomttraces.com/racing/page/schedule/",
   "parser_version": "1.0",
   "year_detected": 2027,
   "warnings": [
+    "could not parse day label: 'RST Superbike TT'",
+    "could not parse day label: 'Monster Energy Supersport TT Race 1'",
+    "could not parse day label: 'Contingency Day'",
+    "could not parse day label: 'RL360 Superstock TT'",
+    "could not parse day label: 'Motul Sidecar TT Race 1'",
+    "could not parse day label: 'Monster Energy Supersport TT Race 2'",
+    "could not parse day label: 'Carole Nash Sportbike TT Race 1'",
+    "could not parse day label: 'Contingency Day'",
+    "could not parse day label: 'Milwaukee Senior TT'",
+    "could not parse day label: 'Motul Sidecar TT Race 2'",
+    "could not parse day label: 'Carole Nash Sportbike TT Race 2'",
     "2027-05-31: unrecognised cell content (0 result-link markers); safety net will flag for verification",
     "2027-06-01: unrecognised cell content (0 result-link markers); safety net will flag for verification",
     "2027-06-02: unrecognised cell content (0 result-link markers); safety net will flag for verification",
@@ -20,7 +31,7 @@
   "validation": {
     "status": "rejected",
     "reasons": [
-      "parsed dates (2027-05-31 - 2027-06-12) span the wrong year for today (2026-12-17)"
+      "parsed dates (2027-05-31 - 2027-06-12) span the wrong year for today (2026-12-18)"
     ],
     "diff_summary": {
       "entries_parsed": 13,
@@ -52,7 +63,7 @@
       "event": "tt",
       "course": "mountain",
       "date": "2027-05-31",
-      "day": "Mon (UK Bank Holiday)",
+      "day": "Mon",
       "_unrecognised_state": true,
       "_cell_text_excerpt": "Qualifying"
     },
@@ -94,7 +105,7 @@
       "date": "2027-06-05",
       "day": "Sat",
       "_unrecognised_state": true,
-      "_cell_text_excerpt": "RST Superbike TT (6 laps)"
+      "_cell_text_excerpt": "RST Superbike TT"
     },
     {
       "event": "tt",
@@ -102,7 +113,7 @@
       "date": "2027-06-06",
       "day": "Sun",
       "_unrecognised_state": true,
-      "_cell_text_excerpt": "Monster Energy Supersport TT Race 1 (4 laps)"
+      "_cell_text_excerpt": "Monster Energy Supersport TT Race 1"
     },
     {
       "event": "tt",
@@ -110,7 +121,7 @@
       "date": "2027-06-07",
       "day": "Mon",
       "_unrecognised_state": true,
-      "_cell_text_excerpt": "Contingency day"
+      "_cell_text_excerpt": "Contingency Day"
     },
     {
       "event": "tt",
@@ -118,7 +129,7 @@
       "date": "2027-06-08",
       "day": "Tue",
       "_unrecognised_state": true,
-      "_cell_text_excerpt": "RL360 Superstock TT (4 laps) Motul Sidecar TT Race 1 (2 laps)"
+      "_cell_text_excerpt": "RL360 Superstock TT Motul Sidecar TT Race 1"
     },
     {
       "event": "tt",
@@ -126,7 +137,7 @@
       "date": "2027-06-09",
       "day": "Wed",
       "_unrecognised_state": true,
-      "_cell_text_excerpt": "Monster Energy Supersport TT Race 2 (4 laps) Carole Nash Sportbike TT Race 1 (4 laps)"
+      "_cell_text_excerpt": "Monster Energy Supersport TT Race 2 Carole Nash Sportbike TT Race 1"
     },
     {
       "event": "tt",
@@ -134,7 +145,7 @@
       "date": "2027-06-10",
       "day": "Thu",
       "_unrecognised_state": true,
-      "_cell_text_excerpt": "Contingency day"
+      "_cell_text_excerpt": "Contingency Day"
     },
     {
       "event": "tt",
@@ -142,7 +153,7 @@
       "date": "2027-06-11",
       "day": "Fri (Isle of Man Bank Holiday)",
       "_unrecognised_state": true,
-      "_cell_text_excerpt": "Milwaukee Senior TT (6 laps)"
+      "_cell_text_excerpt": "Milwaukee Senior TT"
     },
     {
       "event": "tt",
@@ -150,7 +161,7 @@
       "date": "2027-06-12",
       "day": "Sat",
       "_unrecognised_state": true,
-      "_cell_text_excerpt": "Motul Sidecar TT Race 2 (2 laps) Carole Nash Sportbike TT Race 2 (4 laps)"
+      "_cell_text_excerpt": "Motul Sidecar TT Race 2 Carole Nash Sportbike TT Race 2"
     }
   ]
 }
