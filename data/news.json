@@ -1,7 +1,13 @@
 {
-  "last_fetch": "2026-12-16T16:56:04Z",
-  "schedule_changed": true,
+  "last_fetch": "2026-12-19T11:45:02Z",
+  "schedule_changed": false,
   "headlines": [
+    {
+      "title": "Injured TT racer thanks fans for 'incredible support' for hospital garden",
+      "url": "https://www.manxradio.com/news/isle-of-man-news/injured-tt-racer-thanks-fans-for-incredible-support-for-hospital-garden/",
+      "first_seen": "2026-12-19T11:45:02Z",
+      "source_date": ""
+    },
     {
       "title": "'It's devastating': Sidecar teams react to decision to suspend class",
       "url": "https://www.manxradio.com/news/isle-of-man-news/its-devastating-sidecar-teams-react-to-decision-to-suspend-class/",
@@ -102,12 +108,6 @@
       "title": "Sidecar regulations amended for TT 2027",
       "url": "https://www.manxradio.com/news/isle-of-man-sport/sidecar-regulations-amended-for-tt-2027/",
       "first_seen": "2026-11-19T15:31:24Z",
-      "source_date": ""
-    },
-    {
-      "title": "Sidecar TT changes will be 'a fresh start' says Birchall",
-      "url": "https://www.manxradio.com/news/isle-of-man-sport/sidecar-tt-changes-will-be-a-fresh-start-says-birchall/",
-      "first_seen": "2026-11-18T15:26:15Z",
       "source_date": ""
     }
   ]
