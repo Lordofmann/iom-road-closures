@@ -1,4 +1,17 @@
 {
-  "last_fetch": "2026-12-31T14:10:21Z",
-  "items": []
+  "last_fetch": "2027-01-01T14:45:36Z",
+  "items": [
+    {
+      "id": "tt-schedule-applied-2027-01-01T14:45:36Z",
+      "tier": "auto",
+      "text": "TT schedule auto-updated from iomttraces (1 day changed: 3rd of June)",
+      "source_name": "iomttraces.com",
+      "source_url": "https://www.iomttraces.com/racing/page/schedule/",
+      "timestamp": "2027-01-01T14:45:36Z",
+      "first_seen": "2027-01-01T14:45:36Z",
+      "implies_schedule_change": true,
+      "event": "tt",
+      "note": "The route checker has been updated with these times. Always verify against the official source or the Road Information Hotline (01624 685888) before setting off."
+    }
+  ]
 }

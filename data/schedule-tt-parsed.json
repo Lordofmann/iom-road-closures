@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-31T14:10:21Z",
+  "fetched_at": "2027-01-01T14:45:36Z",
   "source_url": "https://www.iomttraces.com/racing/page/schedule/",
   "parser_version": "1.0",
   "year_detected": 2027,
@@ -29,10 +29,8 @@
     "2027-06-12: unrecognised cell content (0 result-link markers); safety net will flag for verification"
   ],
   "validation": {
-    "status": "rejected",
-    "reasons": [
-      "parsed dates (2027-05-31 - 2027-06-12) span the wrong year for today (2026-12-31)"
-    ],
+    "status": "ok",
+    "reasons": [],
     "diff_summary": {
       "entries_parsed": 13,
       "entries_in_current_array": 14,
