@@ -1,7 +1,13 @@
 {
-  "last_fetch": "2027-01-01T14:45:36Z",
+  "last_fetch": "2027-01-02T13:20:48Z",
   "schedule_changed": false,
   "headlines": [
+    {
+      "title": "TT travelling marshal nominated for UK award",
+      "url": "https://www.manxradio.com/news/isle-of-man-sport/tt-travelling-marshal-nominated-for-uk-award/",
+      "first_seen": "2027-01-02T13:20:48Z",
+      "source_date": ""
+    },
     {
       "title": "Injured TT racer thanks fans for 'incredible support' for hospital garden",
       "url": "https://www.manxradio.com/news/isle-of-man-news/injured-tt-racer-thanks-fans-for-incredible-support-for-hospital-garden/",
@@ -37,12 +43,6 @@
       "url": "https://www.manxradio.com/news/isle-of-man-sport/rob-hodson-extends-affiliation-with-smt-racing/",
       "first_seen": "2026-12-08T17:57:27Z",
       "source_date": ""
-    },
-    {
-      "title": "Founds & Walmsley link up with SMT Racing for TT 2027",
-      "url": "https://www.manxradio.com/news/isle-of-man-sport/founds-and-walmsley-link-up-with-smt-racing-for-tt-2027/",
-      "first_seen": "2026-12-03T06:45:54Z",
-      "source_date": "Thompson first took charge of the event in 2012"
     }
   ]
 }
